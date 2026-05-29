@@ -1,0 +1,6 @@
+{
+  "name": "Clock",
+  "description": "A elegant and precise modern Clock app featuring World Clock, Alarms, Stopwatch, and countdown Timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
